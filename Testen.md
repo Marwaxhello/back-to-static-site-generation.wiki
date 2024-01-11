@@ -11,3 +11,18 @@ De tweede discussie ontstond tussen Marco en mij over de zoekbalk. Ik vond dat h
 #### KENNISCLIPS
 
 Bij de pagina met kennisclips had ik ook een aantal vragen aan Charley. Ik was aanvankelijk in de veronderstelling dat het een pagina was die uitsluitend bedoeld was voor de weergave van kennisclips. Later bleek echter dat het een pagina was met diverse inhoud. Met 'diverse inhoud' bedoel ik dat er een sectie was voor tekst die verband hield met de video's. Hierdoor wilde ze eigenlijk een andere lay-out dan de laatste die ik had gemaakt. Charley gaf aan dat haar man mij een prototype zou sturen.
+
+***
+
+##### `EIND EVALUATIE`
+
+Bij de oplevering had ik de gelegenheid om mijn website te presenteren en heb ik aandachtig geluisterd naar hun feedback. Vervolgens heb ik de ontvangen feedback samengevat.
+
+* Link: Link uit hygraph nog fixen.
+* Responsive: Nog fixen.
+* Carousel: Work in progress, komt nog.
+* Video witruimte: De video moet iets meer van de rand.
+* OF Video tumbnail: De tumbnail van de video moet die zwarte rand bovenaan kunnen veranderen.
+* Achtergrond: De grijze achtergrond uit het prototype mag precies achter de videoclip. De height dus, de width mag over hele scherm.
+* Tekst: De tekst onder de kop mag het andere font uit het prototype.
+* Tekst witruimte: 10-12 woorden op een regel.
