@@ -12,12 +12,16 @@ De tweede discussie ontstond tussen Marco en mij over de zoekbalk. Ik vond dat h
 
 Bij de pagina met kennisclips had ik ook een aantal vragen aan Charley. Ik was aanvankelijk in de veronderstelling dat het een pagina was die uitsluitend bedoeld was voor de weergave van kennisclips. Later bleek echter dat het een pagina was met diverse inhoud. Met 'diverse inhoud' bedoel ik dat er een sectie was voor tekst die verband hield met de video's. Hierdoor wilde ze eigenlijk een andere lay-out dan de laatste die ik had gemaakt. Charley gaf aan dat haar man mij een prototype zou sturen. Verder vroeg ik aan Charley of er een categorienavigatie moest zijn voor de kennisclips. Haar antwoord was dat dit kon worden overwogen als er tijd over was.
 
+#### CONCLUSIE
+
+Ik dien twee afzonderlijke usertests uit te voeren om de reacties van gebruikers op de header te peilen. Tegelijkertijd zal ik wachten op de nieuwste versie van Charley's kennisclips en deze implementeren in overeenstemming met de verkregen feedback.
+
 ***
 
 ##### `EIND EVALUATIE`
 
 
-Bij de oplevering had ik de gelegenheid om mijn website te presenteren en heb ik aandachtig geluisterd naar hun feedback. Vervolgens heb ik de ontvangen feedback samengevat.
+Bij de oplevering had ik de gelegenheid om mijn website te presenteren en heb ik aandachtig geluisterd naar hun feedback. Vervolgens heb ik de ontvangen feedback samengevat. Charley en haar man waardeerden mijn pagina aanzienlijk meer dan voorheen en zijn van mening dat de website nu meer als een volwaardige en complete site overkomt.
 
 * Link: Link uit hygraph nog fixen.
 * Responsive: Nog fixen.
@@ -27,3 +31,7 @@ Bij de oplevering had ik de gelegenheid om mijn website te presenteren en heb ik
 * Achtergrond: De grijze achtergrond uit het prototype mag precies achter de videoclip. De height dus, de width mag over hele scherm.
 * Tekst: De tekst onder de kop mag het andere font uit het prototype.
 * Tekst witruimte: 10-12 woorden op een regel.
+
+#### CONCLUSIE
+
+Er is nog werk aan de winkel in de komende drie weken, maar Charley en haar man waren positief over de huidige staat van mijn pagina. En ik heb nog drie weken om de website volledig af te ronden.
