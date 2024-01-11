@@ -20,7 +20,7 @@ Ik dien twee afzonderlijke usertests uit te voeren om de reacties van gebruikers
 
 ##### `EIND EVALUATIE`
 
-
+#### KENNISCLIPS
 Bij de oplevering had ik de gelegenheid om mijn website te presenteren en heb ik aandachtig geluisterd naar hun feedback. Vervolgens heb ik de ontvangen feedback samengevat. Charley en haar man waardeerden mijn pagina aanzienlijk meer dan voorheen en zijn van mening dat de website nu meer als een volwaardige en complete site overkomt.
 
 * Link: Link uit hygraph nog fixen.
