@@ -45,20 +45,19 @@ Bij de oplevering had ik de gelegenheid om mijn website te presenteren en heb ik
 
 **Mijn vragen:**
 
-1. Moet de dikke lijn onder de header op het video plakken of moet daar witruimte?, want in de prototype staat het aan eklaar.
-2. Moet alles gecentreetd zijn want elke pagina is het wat anders. heo moet het officeel
-3. Moet ik nog een filter-systeem bijdoen of is de carosoul aleen prima?
+1. Moet de dikke lijn onder de header op het video aansluiten of moet er witruimte zijn? In het prototype staat het tegen elkaar.
+2. Moet alles gecentreerd zijn, want elke pagina is het een beetje anders. Hoe moet het officieel?
+3. Moet ik nog een filtersysteem toevoegen of is de carrousel voldoende?
 4. Het veranderen van de YouTube-header of andere elementen is mogelijk tot op zekere hoogte. Niet alles is haalbaar zoals aangegeven in het prototype. Bijvoorbeeld, ik kan het videopictogram niet omzetten naar een zeshoek zoals in het prototype of de like- en deelknoppen aan de andere kant plaatsen vanwege de beperkingen van YouTube. Ik heb hier al pogingen toe gedaan en ook Justus om advies gevraagd, maar niet alles is uitvoerbaar. Is dat acceptabel?
 5. Ziet het er verder goed uit?
 
 **Charley en Ramon's antwoorden:**
 
-1. Nee de tussen de lijn en de video willen we (charley en haar man) graag ruimte. Ramon: Ik heb de prototype heel snel gemaakt en ja daaarom 
-staat het aan elkaar.
-2. Yes, we willen alles gesentreed hebben, bij alle paginas ook.
-3. Als je nog tijd hebt zou dat leuk zijn.
+1. Nee, we willen graag ruimte tussen de lijn en de video. Ramon heeft de prototype snel gemaakt, daarom staat het daar tegen elkaar.
+2. Ja, we willen dat alles gecentreerd is op alle pagina's.
+3. Als je nog tijd hebt, zou het leuk zijn om een filter-systeem toe te voegen.
 4. Ja dat is geen probleem.
-5. Het Kennisclips ziet wordt steeds meer een gehele pagina.
+5. Het Kennisclips gedeelte wordt steeds meer een volledige pagina.
 
 #### CONCLUSIE
 
