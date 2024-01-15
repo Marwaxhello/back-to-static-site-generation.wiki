@@ -43,7 +43,7 @@ Bij de oplevering had ik de gelegenheid om mijn website te presenteren en heb ik
 * Tekst: De tekst onder de kop mag het andere font uit het prototype.
 * Tekst witruimte: 10-12 woorden op een regel.
 
-Mijn vragen:
+**Mijn vragen:**
 
 1. Moet de dikke lijn onder de header op het video plakken of moet daar witruimte?, want in de prototype staat het aan eklaar.
 2. Moet alles gecentreetd zijn want elke pagina is het wat anders. heo moet het officeel
@@ -51,7 +51,7 @@ Mijn vragen:
 4. Het veranderen van de YouTube-header of andere elementen is mogelijk tot op zekere hoogte. Niet alles is haalbaar zoals aangegeven in het prototype. Bijvoorbeeld, ik kan het videopictogram niet omzetten naar een zeshoek zoals in het prototype of de like- en deelknoppen aan de andere kant plaatsen vanwege de beperkingen van YouTube. Ik heb hier al pogingen toe gedaan en ook Justus om advies gevraagd, maar niet alles is uitvoerbaar. Is dat acceptabel?
 5. Ziet het er verder goed uit?
 
-Charley en Ramon's antwoorden:
+**Charley en Ramon's antwoorden:**
 
 1. Nee de tussen de lijn en de video willen we (charley en haar man) graag ruimte. Ramon: Ik heb de prototype heel snel gemaakt en ja daaarom 
 staat het aan elkaar.
