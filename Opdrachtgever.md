@@ -30,10 +30,17 @@ Ik dien twee afzonderlijke usertests uit te voeren om de reacties van gebruikers
 
 ##### `EIND EVALUATIE`
 
+### Oplevering
+
 #### KENNISCLIPS
 
 Bij de oplevering had ik de gelegenheid om mijn website te presenteren en heb ik aandachtig geluisterd naar hun feedback. Vervolgens heb ik de ontvangen feedback samengevat. Charley en haar man waardeerden mijn pagina aanzienlijk meer dan voorheen en zijn van mening dat de website nu meer als een volwaardige en complete site overkomt.
 
+<img width="500" alt="Screenshot 2024-01-15 at 14 16 50" src="https://github.com/Marwaxhello/back-to-static-site-generation/assets/112861555/8dae57b2-523b-4e96-8762-55fa70fceb99">
+
+<br></br>
+
+#### Feedback
 * Link: Link uit hygraph nog fixen.
 * Responsive: Nog fixen.
 * Carousel: Work in progress, komt nog.
