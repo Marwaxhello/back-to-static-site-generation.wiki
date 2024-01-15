@@ -12,12 +12,12 @@ De tweede discussie ontstond tussen Marco en mij over de zoekbalk. Ik vond dat h
 
 Bij de pagina met kennisclips had ik ook een aantal vragen aan Charley. Ik was aanvankelijk in de veronderstelling dat het een pagina was die uitsluitend bedoeld was voor de weergave van kennisclips. Later bleek echter dat het een pagina was met diverse inhoud. Met 'diverse inhoud' bedoel ik dat er een sectie was voor tekst die verband hield met de video's. Hierdoor wilde ze eigenlijk een andere lay-out dan de laatste die ik had gemaakt. Charley gaf aan dat haar man mij een prototype zou sturen. Toen vroeg ik aan Charley of er een categorienavigatie moest zijn voor de kennisclips. Haar antwoord was dat dit kon worden overwogen als er tijd over was. Verder heb ik Charley verschillende vragen gesteld met betrekking tot de huisstijl.
 
-Mijn vragen:
+**Mijn vragen:**
 
 1. Moet ik nog werken aan het inloggen?
 2. Is de lijn in het prototype afhankelijk van de kleur van elke pagina?
 
-Charley's antwoorden:
+**Charley's antwoorden:**
 
 1. Nee, laten we ons nu even concentreren op de huidige opdrachten.
 2. Ja, dat was eigenlijk de bedoeling.
