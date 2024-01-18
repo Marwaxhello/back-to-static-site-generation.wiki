@@ -98,4 +98,6 @@ Tijdens onze taken verdeling neem ik altijd opdrachten waar ik beperkingen mee h
 
 https://github.com/users/kosterm14/projects/7?pane=issue&itemId=49680105
 
+
+### Conclusie
 Het valt me op dat ik vaak zeg dat ik technisch niet sterk ben, maar ik besef altijd dat ik mezelf onderschat. Als tweedejaars front-end ontwikkelaar realiseer ik me dat ik eigenlijk al veel kan. Ik ben trots op mijn vooruitgang en ik blijf elke sprint werken aan het verbeteren van mijn zwakke punten en het optimaal benutten van mijn sterke punten. Ik ga vol vertrouwen door met mijn ontwikkeling.
