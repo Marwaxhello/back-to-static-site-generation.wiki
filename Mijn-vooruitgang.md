@@ -91,3 +91,8 @@ Hier heb ik een ballenbak gemaakt waar ballen zweeven in je scherm en dit heb ik
     });
   });
 ```
+
+### Project board:
+Tijdens onze taken verdeling neem ik altijd opdrachten waar ik beperkingen mee heb zodat ik kan oefenen.
+
+https://github.com/users/kosterm14/projects/7?pane=issue&itemId=49680105
