@@ -2,7 +2,7 @@
 
 Ik heb meerdere opdrachten zelf gedaan om mijn beperkingen aantepakken en daar ben ik nogsteeds mee bezig!
 
-Technische kant:
+**Technische kant:**
 
 Hygraph data implementeren:
 
