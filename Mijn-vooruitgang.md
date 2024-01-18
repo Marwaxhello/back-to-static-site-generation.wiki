@@ -54,6 +54,8 @@ import Footer from "$lib/molecules/footer.svelte";
 
 ### Creative coding ballenbak:
 
+Hier heb ik een ballenbak gemaakt waar ballen zweeven in je scherm en dit heb ik in js gemaakt.
+
 ```js
 <script>
 
