@@ -14,6 +14,7 @@ Hygraph data implementeren:
    <p>{@html category.content.html}</p>
  </article>
 ```
+### GraphQL
 
 ```js
 import { gql } from "graphql-request";
@@ -52,7 +53,7 @@ import Footer from "$lib/molecules/footer.svelte";
 <Footer />
 ```
 
-### Creative coding ballenbak:
+### Creative coding ballenbak JS:
 
 Hier heb ik een ballenbak gemaakt waar ballen zweeven in je scherm en dit heb ik in js gemaakt.
 
